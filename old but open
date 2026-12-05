@@ -1,4 +1,63 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold HD
+https://livetv.shamon-cable.net/proxy/proxy.php?id=71c1612e33197b4d9e2da843926d919910eb
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold select
+https://livetv.shamon-cable.net/proxy/proxy.php?id=1a7e68118947f7357871427552fd668b7cee
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DfJPtVHT/Color-Bangla-Cinema.jpg" group-title="Indian Bangla",Colors Bangla Cinema
+https://s3.itcnbd.live/server-12/stream/NDc.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Indian Bangla",Colors Bangla HD
+https://rangdhonulivetv.indiansserials.com/colorsbangla/tracks-v1a1/mono.ts.m3u8 https://t-plus.aethelcode.workers.dev/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8  https://s3.itcnbd.live/server-12/stream/MTI.m3u8   
+ 
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png",Sony Ten 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8  https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8  
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/wjqC7RYx/20240823_024150.png",Sony Ten 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8  https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8  https://s3.itcnbd.live/server-12/stream/Mjk.m3u8  
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/wjqC7RYx/20240823_024150.png",Sony Ten 3
+http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8   https://r2.amml.in/sony-ten-3-hd/live.m3u8
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/wjqC7RYx/20240823_024150.png",Sony Ten 4
+https://livetv.shamon-cable.net/proxy/proxy.php?id=0834b3c5868f729f23f47f2e6303d3318b06
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/W4tx7R4Q/20240823_024232.png",Sony Ten 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8   https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8   https://s3.itcnbd.live/server-12/stream/MTAx.m3u8 
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/ZnzgZCLS/20240823_024321.png",Star Sports SL 1
+https://s3.itcnbd.live/server-12/stream/Mjg.m3u8       
+
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/rmczbb8g/20240825_060019.png",Star Sports SL 2
+https://s3.itcnbd.live/server-12/stream/MTY.m3u8   
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png" group-title="Sports",Star Sports 1 HD
+https://limon-iptv-link.limon-b.workers.dev/s/own_c0l5QX8CKw6rIcWT2H6tutct5-efka_6Lo8o9ZETsioCR1Z35vh4j3ocefVYKX0o9lXd61D0UTbw5bhmNHV43TQm5J4m5MVQkFoFQSwLukb5xBIlbA8u-z8PcGIdVp3ztm0vvmxLnePPptVAKMo6B9_ZDxd2Su_XOWK3UkwlRalV7M8iFL6DZmGWha3coeYPisRcmjNV05usRJMX8k39xJSxHf5bFQ0WR1Jf5q49ZNk.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Star Movies" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies HD
+https://livetv.shamon-cable.net/proxy/proxy.php?id=d26012c2623da356a2a3e2ea3d133bbce542
+
+#EXTINF:-1 tvg-id="" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies Select
+https://livetv.shamon-cable.net/proxy/proxy.php?id=60ceb38006b0be58394ca2fd39ffca28053b
+
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png" group-title="Indian Bangla",Jalsha Movies
+https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png" group-title="Indian Bangla",Jalsha Movies 2
+https://iptvlive-beta.vercel.app/jalsha-movies/index.m3u8
+
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/6/6e/T_Sports_HD_logo_2021.png" group-title="Sports",T Sports
 https://s1.itcnbd.live/T-Sports-HD/tracks-v1a1/mono.m3u8
 
@@ -282,3 +341,18 @@ https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/manifest/611d79b11b7
 
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/10-by-xfireflix.png" group-title="Sports",Ten Sports
 https://cdn10.zohanayaan.com:1686/hls/tenspk.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
